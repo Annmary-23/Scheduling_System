@@ -1,0 +1,26 @@
+id,name,user_type,contracted_hours,night_only,new_staff,not_together_group,key_worker
+1,Abhilash Rao,Care Staff,36,No,No,,No
+2,Aby Rao,Care Staff,36,No,No,groupA,No
+3,Cherie Rao,Care Staff,36,Yes,No,,No
+4,Chinju Rao,Care Staff,36,No,No,,No
+5,George Rao,Care Staff,36,No,No,groupA,No
+6,Geraldine Rao,Care Staff,36,No,No,,No
+7,Issa Rao,Care Staff,36,Yes,No,,No
+8,Niamh Rao,Care Staff,36,No,No,,No
+9,Prince Rao,Care Staff,36,No,No,,No
+10,Sarath Rao,Care Staff,36,No,No,,No
+11,Angela Rao,Staff Nurse,36,No,No,groupB,Yes
+12,Anna Lee,Care Staff,36,Yes,No,,No
+13,Mark T,Care Staff,36,No,No,groupB,No
+14,Linda P,Care Staff,36,No,No,,No
+15,Peter C,Care Staff,36,No,No,,No
+16,Karen S,Care Staff,36,No,No,,No
+17,Nora H,Care Staff,36,No,No,,No
+18,Frank L,Care Staff,36,No,No,,No
+19,Paula M,Care Staff,36,No,No,,No
+20,Newbie1,Care Staff,24,No,Yes,,No
+21,Newbie2,Care Staff,24,No,Yes,,No
+22,Newbie3,Care Staff,24,No,Yes,,No
+23,Sam D,Care Staff,36,No,No,,No
+24,Luke G,Care Staff,36,No,No,,No
+25,Rita Q,Care Staff,36,No,No,,No
